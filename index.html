@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WE WIN</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Roboto:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1>Welcome to WE WIN</h1>
+                <p>Your path to smarter trading starts here</p>
+                <button id="cta-button" class="cta-button">ลงทะเบียนตอนนี้</button>
+            </div>
+        </section>
+
+        <section id="form-section" class="form-section">
+            <div class="form-container">
+                <h2>ลงทะเบียนเพื่อรับข้อมูล</h2>
+                <p>กรอกแบบฟอร์มด้านล่างเพื่อเริ่มต้น</p>
+                <form id="registration-form" enctype="multipart/form-data">
+                    <div class="form-group">
+                        <label for="fullName">ชื่อ-นามสกุล</label>
+                        <input type="text" id="fullName" name="fullName" placeholder="กรอกชื่อ-นามสกุลของคุณ" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lineId">Line ID</label>
+                        <input type="text" id="lineId" name="lineId" placeholder="กรอก Line ID ของคุณ">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="line_qr">แนบรูปหน้าไลน์ หรือ QR Code Line</label>
+                        <input type="file" id="line_qr" name="line_qr" accept="image/*">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="capital">จำนวนเงินทุนที่พร้อมเทรด (บาท)</label>
+                        <input type="number" id="capital" name="capital" placeholder="ระบุจำนวนเงิน" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="stockGroup">กลุ่มหุ้นที่สนใจ</label>
+                        <input type="text" id="stockGroup" name="stockGroup" placeholder="เช่น เทคโนโลยี, พลังงาน, การเงิน" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tradingStyle">สไตล์การเทรด</label>
+                        <select id="tradingStyle" name="tradingStyle" required>
+                            <option value="" disabled selected>-- กรุณาเลือก --</option>
+                            <option value="ระยะสั้น">ระยะสั้น (Short-term)</option>
+                            <option value="ระยะยาว">ระยะยาว (Long-term)</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" id="submit-btn" class="submit-button">ส่งข้อมูล</button>
+                    <p id="form-status" class="form-status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
